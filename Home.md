@@ -8,7 +8,7 @@ Purpose of this project is to develop an app spread over a series of iterations 
 ## Members
 * Anna Blood: ab00721@my.westga.edu
 * David Barbero: db00300@my.westga.edu
-* Justin Maxwell: jm00724@my.westga.edu
+* Justin Maxwell: jm00724@my.westga.edu (Scrum Master)
 
 ## Links
 
