@@ -14,4 +14,4 @@ Purpose of this project is to develop an app spread over a series of iterations 
 
 * [RentMe Product Backlog G5](https://drive.google.com/file/d/1h9R_V9TcgmuQitLaECbXaG8JLIYCdflk/view?usp=drive_link)
 * [RentMe Group 5 Mockups](https://drive.google.com/file/d/1mP4Z5cgb0jw5-0sbMuE0-lO_aOkOxKpH/view?usp=drive_link)
-* [RentMe Group 5 ERD](https://drive.google.com/file/d/1h9R_V9TcgmuQitLaECbXaG8JLIYCdflk/view?usp=drive_link)
+* [RentMe Group 5 ERD](https://drive.google.com/file/d/1rKB4YSzIqiiJO6NymC7FLtwgWSOaVOcx/view?usp=drive_link)
